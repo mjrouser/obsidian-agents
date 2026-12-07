@@ -9,7 +9,8 @@ see [`USAGE.md`](USAGE.md).
 
 - Python 3.11+
   - Python 3.11 is the supported compatibility floor.
-  - CI also validates Python 3.14 to match the newer local runtime line.
+  - CI also validates Python 3.14 to catch breakage on a newer Python before
+    the floor moves.
 - Git
 - `make`
 - macOS or Linux shell
